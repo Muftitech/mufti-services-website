@@ -3,14 +3,19 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>Mufti Services Limited</title>
 
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
 <style>
+
 *{
 margin:0;
 padding:0;
 box-sizing:border-box;
-font-family:Arial,sans-serif;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
 }
 
 body{
@@ -19,176 +24,762 @@ color:#333;
 }
 
 header{
-background:#0a8f4d;
-color:white;
-padding:20px;
+position:fixed;
+top:0;
+left:0;
+width:100%;
+background:#0b8f3a;
 display:flex;
 justify-content:space-between;
 align-items:center;
+padding:18px 8%;
+z-index:1000;
+box-shadow:0 3px 10px rgba(0,0,0,.2);
 }
 
-header h2{
-font-size:28px;
+.logo{
+font-size:30px;
+font-weight:700;
+color:#fff;
 }
 
 nav a{
-color:white;
+color:#fff;
 text-decoration:none;
-margin-left:20px;
-font-weight:bold;
+margin-left:25px;
+font-weight:500;
+transition:.3s;
+}
+
+nav a:hover{
+color:#d4ffd4;
 }
 
 .hero{
-background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),url("https://images.unsplash.com/photo-1516321318423-f06f85e504b3");
-background-size:cover;
-background-position:center;
-height:90vh;
+height:100vh;
 display:flex;
 justify-content:center;
 align-items:center;
 text-align:center;
-color:white;
 padding:20px;
+background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+url("https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1500&q=80");
+background-size:cover;
+background-position:center;
+color:white;
 }
 
 .hero h1{
-font-size:50px;
+font-size:60px;
 margin-bottom:20px;
 }
 
 .hero p{
 font-size:22px;
-margin-bottom:30px;
+max-width:900px;
+margin:auto;
+line-height:1.8;
+}
+
+.buttons{
+margin-top:40px;
 }
 
 .btn{
-background:#00b050;
-color:white;
+display:inline-block;
 padding:15px 35px;
+margin:10px;
+background:#00b050;
+color:#fff;
 text-decoration:none;
-border-radius:5px;
-font-weight:bold;
+border-radius:8px;
+font-weight:600;
+transition:.3s;
 }
 
-section{
-padding:60px 10%;
+.btn:hover{
+background:#087030;
 }
 
-.services{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-gap:20px;
-}
-
-.card{
+.btn2{
 background:white;
+color:#0b8f3a;
+}
+
+.btn2:hover{
+background:#eee;
+}
+
+.stats{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:20px;
+padding:80px 8%;
+background:white;
+text-align:center;
+}
+
+.stat-box{
 padding:30px;
 border-radius:10px;
-box-shadow:0 5px 15px rgba(0,0,0,.1);
+box-shadow:0 5px 20px rgba(0,0,0,.1);
 }
 
-.card h3{
-color:#0a8f4d;
-margin-bottom:10px;
+.stat-box h2{
+font-size:40px;
+color:#0b8f3a;
 }
 
-footer{
-background:#0a8f4d;
-color:white;
-text-align:center;
-padding:25px;
-margin-top:40px;
+.stat-box p{
+margin-top:10px;
+font-size:18px;
 }
+
+@media(max-width:768px){
+
+header{
+flex-direction:column;
+}
+
+nav{
+margin-top:15px;
+}
+
+nav a{
+display:inline-block;
+margin:8px;
+}
+
+.hero h1{
+font-size:38px;
+}
+
+.hero p{
+font-size:18px;
+}
+
+.stats{
+grid-template-columns:1fr 1fr;
+}
+
+}
+
 </style>
 
 </head>
+
 <body>
 
 <header>
 
-<h2>Mufti Services Ltd</h2>
+<div class="logo">
+
+Mufti Services Ltd
+
+</div>
 
 <nav>
+
 <a href="#">Home</a>
+
 <a href="#">About</a>
+
 <a href="#">Services</a>
-<a href="#">Projects</a>
+
+<a href="#">MuftiPay</a>
+
+<a href="#">ICT Training</a>
+
 <a href="#">Contact</a>
+
 </nav>
 
 </header>
 
-<div class="hero">
+<section class="hero">
 
 <div>
 
 <h1>Building the Future Through Technology & Innovation</h1>
 
-<p>Empowering Businesses, Government Institutions and Individuals with Digital Solutions, ICT Training, Software Development and Financial Technology.</p>
+<p>
+
+Empowering Businesses, Government Institutions and Individuals with Digital Solutions, ICT Training, Software Development and Financial Technology.
+
+</p>
+
+<div class="buttons">
 
 <a href="#" class="btn">Get Started</a>
 
-<a href="#contact" class="btn" style="background:#ffffff;color:#0b8f3a;margin-left:15px;">
-Contact Us
-</a>
+<a href="#" class="btn btn2">Contact Us</a>
 
-</div>
-
-</div>
-
-<section>
-
-<h2 style="text-align:center;margin-bottom:40px;">Our Services</h2>
-
-<div class="services">
-
-<div class="card">
-<h3>Software Development</h3>
-<p>Professional software solutions for businesses.</p>
-</div>
-
-<div class="card">
-<h3>Website Development</h3>
-<p>Modern websites for companies and organizations.</p>
-</div>
-
-<div class="card">
-<h3>Mobile App Development</h3>
-<p>Android and iOS applications.</p>
-</div>
-
-<div class="card">
-<h3>Digital Marketing</h3>
-<p>Brand promotion and online advertising.</p>
-</div>
-
-<div class="card">
-<h3>ICT Training</h3>
-<p>Professional technology and digital skills training.</p>
-</div>
-
-<div class="card">
-<h3>Muftipay</h3>
-<p>Digital payment and fintech solutions.</p>
 </div>
 
 </div>
 
 </section>
 
-<footer>
+<section class="stats">
 
-<h3>Mufti Services Limited</h3>
+<div class="stat-box">
+<h2>5000+</h2>
+<p>People Trained</p>
+</div>
 
-<p>📍 Gombe & Abuja, Nigeria</p>
+<div class="stat-box">
+<h2>200+</h2>
+<p>Projects</p>
+</div>
 
-<p>📞 +234 814 662 2052</p>
+<div class="stat-box">
+<h2>100+</h2>
+<p>Business Clients</p>
+</div>
 
-<p>✉️ muftiservicesltd@gmail.com</p>
+<div class="stat-box">
+<h2>98%</h2>
+<p>Client Satisfaction</p>
+</div>
 
-<p>© 2026 Mufti Services Limited. All Rights Reserved.</p>
+</section>
+<!-- ABOUT SECTION -->
+
+<section style="padding:80px 8%;background:#f5f5f5;">
+
+<h2 style="text-align:center;font-size:40px;color:#0b8f3a;margin-bottom:20px;">
+About Mufti Services Limited
+</h2>
+
+<p style="max-width:1000px;margin:auto;text-align:center;font-size:18px;line-height:1.9;">
+
+Mufti Services Limited is a leading technology, innovation and skills development company committed to empowering governments, NGOs, development partners, businesses and individuals through world-class digital solutions, ICT consulting, youth empowerment and modern technology services.
+
+Our mission is to drive digital transformation, economic growth and sustainable development across Africa through innovative, reliable and professional technology solutions.
+
+</p>
+
+</section>
+
+
+<!-- OUR CORE SERVICES -->
+
+<section style="padding:80px 8%;">
+
+<h2 style="text-align:center;font-size:40px;color:#0b8f3a;margin-bottom:15px;">
+Our Core Services
+</h2>
+
+<p style="text-align:center;font-size:18px;color:#666;margin-bottom:50px;">
+Professional Technology Solutions for Governments, NGOs, Businesses and Development Partners.
+</p>
+
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:25px;">
+
+<div class="stat-box">
+<h3>🎓 ICT Training & Youth Empowerment</h3>
+<p>Digital skills, entrepreneurship, vocational training and capacity building programmes.</p>
+</div>
+
+<div class="stat-box">
+<h3>💼 Digital Transformation & ICT Consulting</h3>
+<p>ICT strategy, e-government solutions and digital transformation services.</p>
+</div>
+
+<div class="stat-box">
+<h3>💻 Software, Web & Mobile App Development</h3>
+<p>Enterprise software, websites, portals and Android/iOS applications.</p>
+</div>
+
+<div class="stat-box">
+<h3>💳 Financial Technology (MuftiPay)</h3>
+<p>Digital payments, financial inclusion, merchant services and fintech solutions.</p>
+</div>
+
+<div class="stat-box">
+<h3>🤖 Artificial Intelligence & Data Analytics</h3>
+<p>AI solutions, automation, dashboards, business intelligence and predictive analytics.</p>
+</div>
+
+<div class="stat-box">
+<h3>📢 Digital Marketing & Media Solutions</h3>
+<p>Branding, digital campaigns, social media management and content creation.</p>
+</div>
+
+<div class="stat-box">
+<h3>📹 CCTV Camera Installation & Security Solutions</h3>
+<p>Installation, maintenance, surveillance systems and biometric access control.</p>
+</div>
+
+<div class="stat-box">
+<h3>🛒 Procurement & ICT Equipment Supply</h3>
+<p>Supply, installation and maintenance of ICT equipment and smart technology solutions.</p>
+</div>
+
+<div class="stat-box">
+<h3>☁️ Cloud Infrastructure & Cybersecurity</h3>
+<p>Cloud services, network infrastructure, cybersecurity and data protection.</p>
+</div>
+
+<div class="stat-box">
+<h3>📊 Monitoring, Evaluation & Project Management</h3>
+<p>Digital data collection, M&E systems, project implementation and technical support.</p>
+</div>
+
+</div>
+
+</section><!-- CONTACT SECTION -->
+
+<section id="contact" style="padding:80px 8%;background:#0b8f3a;color:white;">
+
+<h2 style="text-align:center;font-size:40px;margin-bottom:20px;">
+Contact Us
+</h2>
+
+<p style="text-align:center;font-size:18px;max-width:800px;margin:auto;margin-bottom:50px;line-height:1.8;">
+
+Ready to transform your organization with innovative technology solutions?
+Get in touch with Mufti Services Limited today.
+
+</p>
+
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:30px;">
+
+<div>
+
+<h3>📍 Head Office</h3>
+
+<p>
+Gombe State, Nigeria
+</p>
+
+<br>
+
+<h3>🏢 Abuja Office</h3>
+
+<p>
+Abuja, FCT, Nigeria
+</p>
+
+</div>
+
+<div>
+
+<h3>📞 Phone</h3>
+
+<p>+234 XXX XXX XXXX</p>
+
+<br>
+
+<h3>📧 Email</h3>
+
+<p>info@muftiservices.com</p>
+
+<br>
+
+<h3>🌐 Website</h3>
+
+<p>www.muftiservices.com</p>
+
+</div>
+
+<div>
+
+<h3>🤝 Follow Us</h3>
+
+<p>Facebook</p>
+
+<p>LinkedIn</p>
+
+<p>X (Twitter)</p>
+
+<p>Instagram</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer style="background:#111;color:white;padding:40px 8%;text-align:center;">
+
+<h2 style="color:#00d26a;">
+Mufti Services Limited
+</h2>
+
+<p style="margin-top:15px;font-size:17px;line-height:1.8;">
+
+Empowering Governments, NGOs, Development Partners, Businesses and Youths through Technology, Innovation and Skills Development.
+
+</p>
+
+<hr style="margin:30px 0;border:1px solid #333;">
+
+<p>
+
+© 2026 Mufti Services Limited.
+All Rights Reserved.
+
+</p>
 
 </footer>
 
 </body>
+
+</html>
+<!-- SECTORS WE SERVE -->
+
+<section style="padding:80px 8%;background:#f5f5f5;">
+
+<h2 style="text-align:center;font-size:40px;color:#0b8f3a;margin-bottom:15px;">
+Sectors We Serve
+</h2>
+
+<p style="text-align:center;font-size:18px;color:#666;max-width:900px;margin:auto;margin-bottom:50px;">
+Delivering innovative technology, digital transformation and capacity development solutions across key sectors.
+</p>
+
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:25px;">
+
+<div class="stat-box">
+<h3>🏛 Government & Public Sector</h3>
+<p>E-Government, digital transformation and ICT modernization solutions.</p>
+</div>
+
+<div class="stat-box">
+<h3>🌍 NGOs & Development Partners</h3>
+<p>M&E, data systems, digital programmes and capacity building support.</p>
+</div>
+
+<div class="stat-box">
+<h3>🏢 Corporate Organizations</h3>
+<p>Enterprise technology, automation and business solutions.</p>
+</div>
+
+<div class="stat-box">
+<h3>🎓 Education</h3>
+<p>Smart classrooms, ICT labs, digital learning and skills development.</p>
+</div>
+
+<div class="stat-box">
+<h3>🏥 Healthcare</h3>
+<p>Health information systems, digital records and data management.</p>
+</div>
+
+<div class="stat-box">
+<h3>💰 Financial Institutions</h3>
+<p>FinTech, digital payments and financial inclusion services.</p>
+</div>
+
+<div class="stat-box">
+<h3>🌾 Agriculture</h3>
+<p>Digital agriculture, data collection and technology solutions.</p>
+</div>
+
+<div class="stat-box">
+<h3>👥 Youth & Community Development</h3>
+<p>Empowerment, entrepreneurship and digital skills programmes.</p>
+</div>
+
+</div>
+
+</section>
+<!-- WHY PARTNER WITH MUFTI SERVICES LIMITED -->
+
+<section style="padding:80px 8%;background:#ffffff;">
+
+<h2 style="text-align:center;font-size:40px;color:#0b8f3a;margin-bottom:15px;">
+Why Partner With Mufti Services Limited
+</h2>
+
+<p style="text-align:center;font-size:18px;color:#666;max-width:900px;margin:auto;margin-bottom:50px;line-height:1.8;">
+
+We are committed to delivering innovative, reliable and sustainable technology solutions that empower governments, development partners, NGOs and businesses to achieve measurable impact.
+
+</p>
+
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:25px;">
+
+<div class="stat-box">
+<h3>🏆 Proven Technical Expertise</h3>
+<p>Experienced professionals delivering innovative ICT solutions across multiple sectors.</p>
+</div>
+
+<div class="stat-box">
+<h3>🌍 Government & Development Partner Focus</h3>
+<p>Solutions designed to support government institutions, NGOs and international development programmes.</p>
+</div>
+
+<div class="stat-box">
+<h3>🚀 End-to-End Project Delivery</h3>
+<p>From planning and implementation to training, technical support and long-term maintenance.</p>
+</div>
+
+<div class="stat-box">
+<h3>🎓 Youth & Workforce Empowerment</h3>
+<p>Building digital skills, entrepreneurship and employment opportunities for sustainable growth.</p>
+</div>
+
+<div class="stat-box">
+<h3>🤖 Innovation & Emerging Technologies</h3>
+<p>Leveraging Artificial Intelligence, automation and digital transformation to improve efficiency.</p>
+</div>
+
+<div class="stat-box">
+<h3>🔒 Security & Reliability</h3>
+<p>Secure systems, cybersecurity best practices and trusted technology infrastructure.</p>
+</div>
+
+<div class="stat-box">
+<h3>📊 Results-Driven Approach</h3>
+<p>Delivering measurable outcomes through data-driven planning, monitoring and continuous improvement.</p>
+</div>
+
+<div class="stat-box">
+<h3>🤝 Trusted Collaboration</h3>
+<p>Building long-term partnerships based on transparency, professionalism and quality service delivery.</p>
+</div>
+
+</div>
+
+</section>
+<!-- OUR IMPACT -->
+
+<section style="padding:80px 8%;background:#0b8f3a;color:white;">
+
+<h2 style="text-align:center;font-size:40px;margin-bottom:15px;">
+Our Impact
+</h2>
+
+<p style="text-align:center;font-size:18px;max-width:900px;margin:auto;margin-bottom:60px;line-height:1.8;">
+
+Delivering measurable results through innovation, technology, youth empowerment and strategic partnerships across Nigeria and beyond.
+
+</p>
+
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:30px;text-align:center;">
+
+<div>
+<h2 style="font-size:50px;">5,000+</h2>
+<p>Youths Empowered</p>
+</div>
+
+<div>
+<h2 style="font-size:50px;">200+</h2>
+<p>Projects Successfully Delivered</p>
+</div>
+
+<div>
+<h2 style="font-size:50px;">100+</h2>
+<p>Organizations & Business Clients</p>
+</div>
+
+<div>
+<h2 style="font-size:50px;">36 + FCT</h2>
+<p>Nationwide Service Coverage</p>
+</div>
+
+<div>
+<h2 style="font-size:50px;">98%</h2>
+<p>Client Satisfaction Rate</p>
+</div>
+
+<div>
+<h2 style="font-size:50px;">24/7</h2>
+<p>Technical Support</p>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- TRUSTED BY -->
+
+<section style="padding:80px 8%;background:#f8f9fa;">
+
+<h2 style="text-align:center;font-size:40px;color:#0b8f3a;margin-bottom:15px;">
+Trusted By
+</h2>
+
+<p style="text-align:center;font-size:18px;color:#666;max-width:900px;margin:auto;margin-bottom:50px;">
+
+We provide innovative technology solutions for public institutions, development partners, businesses and communities.
+
+</p>
+
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:25px;">
+
+<div class="stat-box">
+<h3>🏛 Government Institutions</h3>
+</div>
+
+<div class="stat-box">
+<h3>🌍 NGOs & Development Partners</h3>
+</div>
+
+<div class="stat-box">
+<h3>🏢 Corporate Organizations</h3>
+</div>
+
+<div class="stat-box">
+<h3>🏦 Financial Institutions</h3>
+</div>
+
+<div class="stat-box">
+<h3>🎓 Educational Institutions</h3>
+</div>
+
+<div class="stat-box">
+<h3>🏥 Healthcare Organizations</h3>
+</div>
+
+</div>
+
+</section>
+<!-- CONTACT US -->
+
+<section id="contact" style="padding:80px 8%;background:#ffffff;">
+
+<h2 style="text-align:center;font-size:40px;color:#0b8f3a;margin-bottom:15px;">
+Contact Us
+</h2>
+
+<p style="text-align:center;font-size:18px;color:#666;max-width:900px;margin:auto;margin-bottom:50px;line-height:1.8;">
+Ready to discuss your next project? Our team is available to support governments, NGOs, development partners and businesses with innovative technology solutions.
+</p>
+
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:30px;">
+
+<div class="stat-box">
+<h3>📍 Head Office</h3>
+<p>Gombe State, Nigeria</p>
+
+<br>
+
+<h3>🏢 Branch Office</h3>
+<p>Abuja, FCT, Nigeria</p>
+</div>
+
+<div class="stat-box">
+<h3>📞 Phone</h3>
+<p>+234 XXX XXX XXXX</p>
+
+<br>
+
+<h3>📧 Email</h3>
+<p>info@muftiservices.com</p>
+
+<br>
+
+<h3>🌐 Website</h3>
+<p>www.muftiservices.com</p>
+</div>
+
+<div class="stat-box">
+<h3>💬 Follow Us</h3>
+
+<p>Facebook</p>
+<p>LinkedIn</p>
+<p>X (Twitter)</p>
+<p>Instagram</p>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- CALL TO ACTION -->
+
+<section style="padding:70px 8%;background:#0b8f3a;color:white;text-align:center;">
+
+<h2 style="font-size:42px;margin-bottom:20px;">
+Let's Build the Future Together
+</h2>
+
+<p style="font-size:19px;max-width:850px;margin:auto;line-height:1.8;margin-bottom:35px;">
+
+Partner with Mufti Services Limited to deliver innovative technology solutions, empower communities and accelerate sustainable development.
+
+</p>
+
+<a href="#contact" class="btn">Request a Consultation</a>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer style="background:#111;color:#ddd;padding:60px 8%;">
+
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:40px;">
+
+<div>
+
+<h2 style="color:#00d26a;">
+Mufti Services Limited
+</h2>
+
+<p style="margin-top:20px;line-height:1.9;">
+
+Technology • Innovation • Skills Development
+
+</p>
+
+</div>
+
+<div>
+
+<h3>Quick Links</h3>
+
+<p>Home</p>
+<p>About Us</p>
+<p>Services</p>
+<p>Projects</p>
+<p>Contact</p>
+
+</div>
+
+<div>
+
+<h3>Core Services</h3>
+
+<p>ICT Training</p>
+<p>Software Development</p>
+<p>Artificial Intelligence</p>
+<p>Digital Marketing</p>
+<p>ICT Equipment Supply</p>
+
+</div>
+
+<div>
+
+<h3>Contact Information</h3>
+
+<p>📍 Gombe & Abuja, Nigeria</p>
+
+<p>📞 +234 XXX XXX XXXX</p>
+
+<p>📧 info@muftiservices.com</p>
+
+</div>
+
+</div>
+
+<hr style="margin:40px 0;border:1px solid #333;">
+
+<p style="text-align:center;">
+
+© 2026 Mufti Services Limited. All Rights Reserved.
+
+</p>
+
+</footer>
+
+</body>
+
 </html>
