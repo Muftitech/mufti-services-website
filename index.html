@@ -14,59 +14,64 @@ font-family:Arial,sans-serif;
 }
 
 body{
-background:#f5f5f5;
+background:#f8f9fa;
+color:#333;
 }
 
 header{
-background:#006837;
+background:#0a8f4d;
 color:white;
 padding:20px;
-text-align:center;
+display:flex;
+justify-content:space-between;
+align-items:center;
 }
 
-nav{
-background:#004d29;
-padding:12px;
-text-align:center;
+header h2{
+font-size:28px;
 }
 
 nav a{
 color:white;
 text-decoration:none;
-margin:15px;
+margin-left:20px;
 font-weight:bold;
 }
 
 .hero{
-background:#006837;
-color:white;
-padding:80px 20px;
+background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),url("https://images.unsplash.com/photo-1516321318423-f06f85e504b3");
+background-size:cover;
+background-position:center;
+height:90vh;
+display:flex;
+justify-content:center;
+align-items:center;
 text-align:center;
+color:white;
+padding:20px;
 }
 
 .hero h1{
-font-size:40px;
-margin-bottom:15px;
-}
-
-.hero p{
-font-size:18px;
+font-size:50px;
 margin-bottom:20px;
 }
 
+.hero p{
+font-size:22px;
+margin-bottom:30px;
+}
+
 .btn{
-background:white;
-color:#006837;
-padding:12px 25px;
-border-radius:5px;
+background:#00b050;
+color:white;
+padding:15px 35px;
 text-decoration:none;
+border-radius:5px;
 font-weight:bold;
 }
 
 section{
-padding:60px 20px;
-max-width:1100px;
-margin:auto;
+padding:60px 10%;
 }
 
 .services{
@@ -77,28 +82,31 @@ gap:20px;
 
 .card{
 background:white;
-padding:20px;
+padding:30px;
 border-radius:10px;
-box-shadow:0 2px 8px rgba(0,0,0,.1);
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.card h3{
+color:#0a8f4d;
+margin-bottom:10px;
 }
 
 footer{
-background:#004d29;
+background:#0a8f4d;
 color:white;
-padding:25px;
 text-align:center;
+padding:25px;
 margin-top:40px;
 }
 </style>
 
 </head>
-
 <body>
 
 <header>
-<h2>Mufti Services Limited</h2>
-<p>Technology • Innovation • Skills Development</p>
-</header>
+
+<h2>Mufti Services Ltd</h2>
 
 <nav>
 <a href="#">Home</a>
@@ -108,54 +116,56 @@ margin-top:40px;
 <a href="#">Contact</a>
 </nav>
 
+</header>
+
 <div class="hero">
+
+<div>
+
 <h1>Welcome to Mufti Services Limited</h1>
 
-<p>
-Providing innovative technology solutions, digital transformation,
-ICT training, fintech and business support services.
-</p>
+<p>Technology • Innovation • Skills Development</p>
 
-<a href="#" class="btn">Contact Us</a>
+<a href="#" class="btn">Explore Our Services</a>
+
+</div>
 
 </div>
 
 <section>
 
-<h2 style="text-align:center;margin-bottom:30px;">
-Our Services
-</h2>
+<h2 style="text-align:center;margin-bottom:40px;">Our Services</h2>
 
 <div class="services">
 
 <div class="card">
 <h3>Software Development</h3>
-<p>Custom web and mobile applications.</p>
+<p>Professional software solutions for businesses.</p>
 </div>
 
 <div class="card">
-<h3>ICT Training</h3>
-<p>Digital skills, coding and professional certifications.</p>
+<h3>Website Development</h3>
+<p>Modern websites for companies and organizations.</p>
 </div>
 
 <div class="card">
-<h3>Networking & CCTV</h3>
-<p>Enterprise networking and security solutions.</p>
+<h3>Mobile App Development</h3>
+<p>Android and iOS applications.</p>
 </div>
 
 <div class="card">
 <h3>Digital Marketing</h3>
-<p>Branding, social media management and online campaigns.</p>
+<p>Brand promotion and online advertising.</p>
+</div>
+
+<div class="card">
+<h3>ICT Training</h3>
+<p>Professional technology and digital skills training.</p>
 </div>
 
 <div class="card">
 <h3>Muftipay</h3>
-<p>Fintech, payments, airtime, data and utility services.</p>
-</div>
-
-<div class="card">
-<h3>Business Consultancy</h3>
-<p>Technology consulting for government, NGOs and businesses.</p>
+<p>Digital payment and fintech solutions.</p>
 </div>
 
 </div>
@@ -168,13 +178,11 @@ Our Services
 
 <p>📍 Gombe & Abuja, Nigeria</p>
 
-<p>📞 +2348146622052</p>
+<p>📞 +234 814 662 2052</p>
 
 <p>✉️ muftiservicesltd@gmail.com</p>
 
-<p style="margin-top:15px;">
-© 2026 Mufti Services Limited. All Rights Reserved.
-</p>
+<p>© 2026 Mufti Services Limited. All Rights Reserved.</p>
 
 </footer>
 
